@@ -2,6 +2,11 @@
 document.addEventListener('DOMContentLoaded', function() {
     console.log('DOM已加载完成');
     
+    // 初始化语言功能（优先于其他功能）
+    if (typeof initLanguage === 'function') {
+        initLanguage();
+    }
+    
     // 初始化所有功能
     initThemeToggle();
     initMobileMenu();
@@ -144,7 +149,8 @@ function handleSubmit(event) {
     // 显示加载状态
     const submitButton = form.querySelector('.submit-button');
     const originalText = submitButton.textContent;
-    submitButton.textContent = '发送中...';
+    const sendingText = getTranslation ? getTranslation('sending') : '发送中...';
+    submitButton.textContent = sendingText;
     submitButton.disabled = true;
     
     // 模拟异步提交
@@ -153,7 +159,8 @@ function handleSubmit(event) {
         console.log('表单数据:', data);
         
         // 显示成功消息
-        showNotification('消息发送成功！我会尽快回复您。', 'success');
+        const successMessage = getTranslation ? getTranslation('sendSuccess') : '消息发送成功！我会尽快回复您。';
+        showNotification(successMessage, 'success');
         
         // 重置表单
         form.reset();

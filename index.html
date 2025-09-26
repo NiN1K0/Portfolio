@@ -3,17 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="个人作品集网站 - 展示我的项目和技能">
-    <meta name="keywords" content="作品集, 个人网站, 项目展示, 前端开发">
-    <title>我的作品集</title>
+    <meta name="description" content="Python开发者个人作品集 - 专注消息中间件、实时数据处理、高可用架构设计，展示技术项目和开发经验">
+    <meta name="keywords" content="Python开发者, 个人作品集, 消息中间件, 实时数据处理, 高可用架构, 后端开发, 全栈开发">
+    <title>Python Developer - 个人作品集</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="languages.js"></script>
 </head>
 <body>
     <header class="header">
         <nav class="nav">
             <div class="nav-container">
                 <div class="logo">
-                    <h1>我的作品集</h1>
+                    <h1>Python Developer</h1>
                 </div>
                 <ul class="nav-menu">
                     <li><a href="#home" class="nav-link">首页</a></li>
@@ -36,8 +37,8 @@
     <main>
         <section id="home" class="hero">
             <div class="hero-content">
-                <h2 class="hero-title">欢迎来到我的作品集</h2>
-                <p class="hero-subtitle">我是一名前端开发者，专注于创建美观且功能强大的网站</p>
+                <h2 class="hero-title">Python Developer</h2>
+                <p class="hero-subtitle">专注于消息中间件、实时数据处理、高可用架构设计</p>
                 <button class="cta-button" onclick="scrollToSection('projects')">查看我的作品</button>
             </div>
         </section>
@@ -47,20 +48,70 @@
                 <h2 class="section-title">关于我</h2>
                 <div class="about-content">
                     <div class="about-text">
-                        <p>我是一名充满热情的前端开发者，拥有丰富的HTML、CSS和JavaScript经验。我热爱创造优雅的用户界面和流畅的用户体验。</p>
+                        <p><strong>Python Developer</strong>，擅长消息中间件、实时数据处理、高可用架构设计。喜欢Rust、幸运星、孤独摇滚、摇曳露营。</p>
                         <div class="skills">
-                            <h3>技能</h3>
+                            <h3>技能专长</h3>
                             <div class="skill-tags">
-                                <span class="skill-tag">HTML5</span>
-                                <span class="skill-tag">CSS3</span>
-                                <span class="skill-tag">JavaScript</span>
-                                <span class="skill-tag">React</span>
-                                <span class="skill-tag">Vue.js</span>
+                                <span class="skill-tag expert">Python</span>
+                                <span class="skill-tag expert">MongoDB</span>
+                                <span class="skill-tag proficient">Next.js</span>
+                                <span class="skill-tag proficient">ElasticSearch</span>
+                                <span class="skill-tag learning">Rust</span>
+                            </div>
+                        </div>
+                        <div class="experience">
+                            <h3>专业经历</h3>
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2010-2014</div>
+                                    <div class="timeline-content">
+                                        <h4>清华大学</h4>
+                                        <p>计算机科学与技术 本科</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2014-2016</div>
+                                    <div class="timeline-content">
+                                        <h4>斯坦福大学</h4>
+                                        <p>计算机科学 硕士</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2017-2020</div>
+                                    <div class="timeline-content">
+                                        <h4>Google</h4>
+                                        <p>软件工程师</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-date">2021-2023</div>
+                                    <div class="timeline-content">
+                                        <h4>OpenAI</h4>
+                                        <p>软件工程师</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="achievements">
+                            <h3>个人成就</h3>
+                            <div class="achievement-list">
+                                <div class="achievement-item">
+                                    <span class="achievement-icon">🏆</span>
+                                    <span class="achievement-text">清华大学优秀毕业生</span>
+                                </div>
+                                <div class="achievement-item">
+                                    <span class="achievement-icon">🎖️</span>
+                                    <span class="achievement-text">微软MVP</span>
+                                </div>
+                                <div class="achievement-item">
+                                    <span class="achievement-icon">🌟</span>
+                                    <span class="achievement-text">华为开发者认证</span>
+                                </div>
                             </div>
                         </div>
                     </div>
                     <div class="about-image">
-                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face" alt="个人照片" class="profile-image">
+                        <img src="https://kirineko.github.io/hita.png" alt="个人照片" class="profile-image">
                     </div>
                 </div>
             </div>
@@ -73,8 +124,8 @@
                     <div class="project-card">
                         <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=200&fit=crop" alt="项目1" class="project-image">
                         <div class="project-info">
-                            <h3>响应式网站</h3>
-                            <p>一个现代化的响应式网站，适配各种设备</p>
+                            <h3>分布式消息中间件</h3>
+                            <p>基于Python开发的高性能消息队列系统，支持百万级并发</p>
                             <div class="project-links">
                                 <a href="#" class="project-link">查看演示</a>
                                 <a href="#" class="project-link">源代码</a>
@@ -84,8 +135,8 @@
                     <div class="project-card">
                         <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=400&h=200&fit=crop" alt="项目2" class="project-image">
                         <div class="project-info">
-                            <h3>任务管理应用</h3>
-                            <p>一个功能完整的任务管理Web应用</p>
+                            <h3>实时数据处理平台</h3>
+                            <p>基于MongoDB和ElasticSearch的实时数据分析和处理系统</p>
                             <div class="project-links">
                                 <a href="#" class="project-link">查看演示</a>
                                 <a href="#" class="project-link">源代码</a>
@@ -95,8 +146,8 @@
                     <div class="project-card">
                         <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=400&h=200&fit=crop" alt="项目3" class="project-image">
                         <div class="project-info">
-                            <h3>电商网站</h3>
-                            <p>一个具有购物车功能的电商网站</p>
+                            <h3>高可用架构监控系统</h3>
+                            <p>基于Rust和Python的分布式系统监控和故障自愈平台</p>
                             <div class="project-links">
                                 <a href="#" class="project-link">查看演示</a>
                                 <a href="#" class="project-link">源代码</a>
@@ -116,11 +167,13 @@
                         <p>如果您对我的工作感兴趣，请随时联系我！</p>
                         <div class="contact-item">
                             <span class="contact-label">邮箱：</span>
-                            <span class="contact-value">your.email@example.com</span>
+                            <span class="contact-value">kirineko@qq.com</span>
                         </div>
                         <div class="contact-item">
-                            <span class="contact-label">电话：</span>
-                            <span class="contact-value">+86 138 0000 0000</span>
+                            <span class="contact-label">个人网页：</span>
+                            <span class="contact-value">
+                                <a href="https://kirineko.github.io" target="_blank" class="social-link">https://kirineko.github.io</a>
+                            </span>
                         </div>
                     </div>
                     <form class="contact-form" onsubmit="handleSubmit(event)">
@@ -145,11 +198,11 @@
 
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2024 我的作品集. 保留所有权利.</p>
+            <p>&copy; 2024 Python Developer. 保留所有权利.</p>
             <div class="social-links">
+                <a href="https://kirineko.github.io" target="_blank" class="social-link">个人网页</a>
                 <a href="#" class="social-link">GitHub</a>
                 <a href="#" class="social-link">LinkedIn</a>
-                <a href="#" class="social-link">Twitter</a>
             </div>
         </div>
     </footer>
